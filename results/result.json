@@ -1,0 +1,17 @@
+{
+ "name": "vlm4_lisa",
+ "group": "P4_VLM",
+ "stage": "S-infer",
+ "verdict": "pass",
+ "reason": "repeated replies equal, above the reference",
+ "metric": "answers that locate the asked object (synthetic scenes)",
+ "value": 0.59,
+ "chance": 0.04,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.133,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-31 08:46",
+ "notes": "LISA 7B v1 (Lai et al. 2024), reasoning segmentation; weights xinlai/LISA-7B-v1; mean mask IoU 0.649; 100 scenes, 0 replies without a location; peak VRAM 19.4 GiB; seed 777"
+}
